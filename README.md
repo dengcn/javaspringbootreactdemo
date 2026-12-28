@@ -52,3 +52,4 @@ Validation errors return `400` with `{ error, fieldErrors: { field: message } }`
 
 - Storage is in-memory; data resets on restart. `TaskRepository` is isolated so it can be swapped for JPA/JDBC.
 - CORS allows the Vite dev servers (`http://localhost:5173`, `http://localhost:3000`) — see `backend/src/main/java/com/example/taskapi/config/CorsConfig.java`.
+- Ports 8080/8081 are occupied by local `llama-server` instances on this machine — see `LLAMA_SETUP.md` for the LLM setup, and `TERMINAL_LOG.md` for the full build/run log.
