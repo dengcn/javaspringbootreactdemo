@@ -1,0 +1,165 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background: #f4f5f7;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #1a1b20;
+    color: #e8e8ea;
+  }
+}
+
+.app {
+  width: min(640px, 92vw);
+  padding: 2rem 0 4rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  margin-top: 0;
+  opacity: 0.7;
+}
+
+.task-form {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .task-form {
+    background: #24252b;
+    border-color: #33353d;
+  }
+}
+
+.task-form h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.task-form input {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+@media (prefers-color-scheme: dark) {
+  .task-form input {
+    background: #1a1b20;
+    border-color: #3a3c44;
+    color: inherit;
+  }
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.45rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background: #3b6cf0;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+button.secondary {
+  background: #6b7280;
+}
+
+button.danger {
+  background: #d64545;
+}
+
+.task-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.task-list li {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .task-list li {
+    background: #24252b;
+    border-color: #33353d;
+  }
+}
+
+.task-list li.done .task-text {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+
+.task-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.task-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-text small {
+  opacity: 0.7;
+}
+
+.row-actions {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.error {
+  background: #fdeaea;
+  color: #a12626;
+  border: 1px solid #f2b8b8;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.muted {
+  opacity: 0.6;
+}
